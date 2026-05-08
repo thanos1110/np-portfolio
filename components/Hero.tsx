@@ -125,7 +125,8 @@ export function Hero() {
               Get in Touch <ArrowRight size={18} />
             </button>
             <a
-              href="#"
+              href="/Niranjan Patil 7666133386.pdf"
+              download
               className="px-8 py-3 border border-zinc-300 dark:border-zinc-700 hover:bg-zinc-50 dark:hover:bg-zinc-900 rounded-full font-medium transition-all flex items-center gap-2"
             >
               Download CV <Download size={18} />
