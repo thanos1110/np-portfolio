@@ -9,7 +9,7 @@ import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
-    <main className="relative">
+    <main className="relative bg-white dark:bg-[#0a0a0a]">
       <Navbar />
       <Hero />
       <About />

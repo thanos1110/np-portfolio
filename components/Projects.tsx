@@ -55,10 +55,10 @@ const projects = [
 
 export function Projects() {
   return (
-    <section id="projects" className="py-24 bg-zinc-50 dark:bg-zinc-900/50">
+    <section id="projects" className="py-24 bg-zinc-50 dark:bg-[#0a0a0a]">
       <div className="container mx-auto px-6">
         <div className="flex flex-col items-center text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Featured Projects</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-zinc-900 dark:text-white">Featured Projects</h2>
           <div className="w-20 h-1.5 bg-blue-600 rounded-full mb-8"></div>
         </div>
 
@@ -71,7 +71,7 @@ export function Projects() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               whileHover={{ y: -5 }}
-              className="bg-white dark:bg-zinc-800 rounded-2xl p-8 shadow-sm border border-zinc-100 dark:border-zinc-700 flex flex-col h-full"
+              className="bg-white dark:bg-zinc-900 rounded-2xl p-8 shadow-sm border border-zinc-100 dark:border-zinc-800 flex flex-col h-full"
             >
               <div className="mb-6 flex justify-between items-start">
                 <div className="p-3 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-xl">
@@ -87,8 +87,8 @@ export function Projects() {
                 </div>
               </div>
 
-              <h3 className="text-xl font-bold mb-3">{project.title}</h3>
-              <p className="text-zinc-600 dark:text-zinc-400 text-sm mb-6 flex-grow leading-relaxed">
+              <h3 className="text-xl font-bold mb-3 text-zinc-900 dark:text-white">{project.title}</h3>
+              <p className="text-zinc-600 dark:text-zinc-300 text-sm mb-6 flex-grow leading-relaxed">
                 {project.description}
               </p>
 
@@ -97,7 +97,7 @@ export function Projects() {
                   {project.tech.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 bg-zinc-100 dark:bg-zinc-700/50 text-zinc-600 dark:text-zinc-400 rounded-full text-xs font-medium"
+                      className="px-3 py-1 bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 rounded-full text-xs font-medium"
                     >
                       {tag}
                     </span>

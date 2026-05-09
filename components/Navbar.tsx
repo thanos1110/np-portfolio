@@ -58,7 +58,7 @@ export function Navbar() {
         <Link
           href="#home"
           onClick={(e) => scrollToSection(e, "#home")}
-          className="text-xl font-bold tracking-tighter hover:opacity-80 transition-opacity"
+          className="text-xl font-bold tracking-tighter hover:opacity-80 transition-opacity text-zinc-900 dark:text-zinc-100"
         >
           NP<span className="text-blue-600">.</span>
         </Link>

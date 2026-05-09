@@ -82,7 +82,7 @@ export function Hero() {
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center pt-20">
+    <section id="home" className="relative min-h-screen flex items-center justify-center pt-20 bg-white dark:bg-[#0a0a0a]">
       <div className="container mx-auto px-6 grid md:grid-cols-1 gap-12 items-center text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -103,17 +103,17 @@ export function Hero() {
             Available for Opportunities
           </h2>
           
-          <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight mb-6">
+          <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 text-zinc-900 dark:text-white">
             Hi, I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Niranjan Patil</span>
           </h1>
           
           <div className="h-12 mb-8">
-            <p className="text-2xl md:text-3xl text-zinc-600 dark:text-zinc-400 font-medium">
-              I am a <span className="text-zinc-900 dark:text-zinc-100 border-r-2 border-blue-600 pr-1 animate-pulse">{text}</span>
+            <p className="text-2xl md:text-3xl text-zinc-600 dark:text-zinc-300 font-medium">
+              I am a <span className="text-zinc-900 dark:text-white border-r-2 border-blue-600 pr-1 animate-pulse">{text}</span>
             </p>
           </div>
 
-          <p className="max-w-2xl mx-auto text-lg text-zinc-600 dark:text-zinc-400 mb-10 leading-relaxed">
+          <p className="max-w-2xl mx-auto text-lg text-zinc-600 dark:text-zinc-300 mb-10 leading-relaxed">
             Specializing in .NET development and ERP solutions. I build scalable desktop and web applications with a focus on performance, security, and user experience.
           </p>
 
@@ -134,13 +134,13 @@ export function Hero() {
           </div>
 
           <div className="flex items-center gap-6 mt-12">
-            <a href="https://www.linkedin.com/in/niranjan-patil-228504228/" target="_blank" className="text-zinc-500 hover:text-blue-600 transition-colors">
+            <a href="https://www.linkedin.com/in/niranjan-patil-228504228/" target="_blank" className="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 transition-colors">
               <LinkedinIcon size={24} />
             </a>
-            <a href="mailto:niranjanpatil268@gmail.com" className="text-zinc-500 hover:text-blue-600 transition-colors">
+            <a href="mailto:niranjanpatil268@gmail.com" className="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 transition-colors">
               <Mail size={24} />
             </a>
-            <a href="#" className="text-zinc-500 hover:text-blue-600 transition-colors">
+            <a href="#" className="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 transition-colors">
               <GithubIcon size={24} />
             </a>
           </div>

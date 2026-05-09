@@ -41,28 +41,28 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="py-12 border-t border-zinc-200 dark:border-zinc-800">
+    <footer className="py-12 border-t border-zinc-200 dark:border-zinc-800 bg-white dark:bg-[#0a0a0a]">
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div>
-            <span className="text-xl font-bold tracking-tighter">
+            <span className="text-xl font-bold tracking-tighter text-zinc-900 dark:text-white">
               NP<span className="text-blue-600">.</span>
             </span>
           </div>
           
           <div className="flex items-center gap-6">
-            <a href="https://www.linkedin.com/in/niranjan-patil-228504228/" target="_blank" className="text-zinc-500 hover:text-blue-600 transition-colors">
+            <a href="https://www.linkedin.com/in/niranjan-patil-228504228/" target="_blank" className="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 transition-colors">
               <LinkedinIcon size={20} />
             </a>
-            <a href="mailto:niranjanpatil268@gmail.com" className="text-zinc-500 hover:text-blue-600 transition-colors">
+            <a href="mailto:niranjanpatil268@gmail.com" className="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 transition-colors">
               <Mail size={20} />
             </a>
-            <a href="#" className="text-zinc-500 hover:text-blue-600 transition-colors">
+            <a href="#" className="text-zinc-500 dark:text-zinc-400 hover:text-blue-600 transition-colors">
               <GithubIcon size={20} />
             </a>
           </div>
 
-          <div className="text-sm text-zinc-500 flex items-center gap-1">
+          <div className="text-sm text-zinc-500 dark:text-zinc-400 flex items-center gap-1">
             <span>© {currentYear} Niranjan Patil. Made with</span>
             <Heart size={14} className="text-red-500 fill-current" />
             <span>using Next.js</span>

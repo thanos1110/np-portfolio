@@ -23,12 +23,12 @@ const LinkedinIcon = ({ size = 24 }: { size?: number }) => (
 
 export function Contact() {
   return (
-    <section id="contact" className="py-24 bg-zinc-50 dark:bg-zinc-900/50">
+    <section id="contact" className="py-24 bg-zinc-50 dark:bg-[#0a0a0a]">
       <div className="container mx-auto px-6">
         <div className="flex flex-col items-center text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Get In Touch</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-zinc-900 dark:text-white">Get In Touch</h2>
           <div className="w-20 h-1.5 bg-blue-600 rounded-full mb-8"></div>
-          <p className="max-w-2xl text-zinc-600 dark:text-zinc-400">
+          <p className="max-w-2xl text-zinc-600 dark:text-zinc-300">
             I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.
           </p>
         </div>
@@ -46,8 +46,8 @@ export function Contact() {
                 <Mail size={24} />
               </div>
               <div>
-                <h4 className="font-bold text-lg mb-1">Email Me</h4>
-                <a href="mailto:niranjanpatil268@gmail.com" className="text-zinc-600 dark:text-zinc-400 hover:text-blue-600 transition-colors">
+                <h4 className="font-bold text-lg mb-1 text-zinc-900 dark:text-white">Email Me</h4>
+                <a href="mailto:niranjanpatil268@gmail.com" className="text-zinc-600 dark:text-zinc-300 hover:text-blue-600 transition-colors">
                   niranjanpatil268@gmail.com
                 </a>
               </div>
@@ -58,8 +58,8 @@ export function Contact() {
                 <Phone size={24} />
               </div>
               <div>
-                <h4 className="font-bold text-lg mb-1">Call Me</h4>
-                <a href="tel:+917666133386" className="text-zinc-600 dark:text-zinc-400 hover:text-blue-600 transition-colors">
+                <h4 className="font-bold text-lg mb-1 text-zinc-900 dark:text-white">Call Me</h4>
+                <a href="tel:+917666133386" className="text-zinc-600 dark:text-zinc-300 hover:text-blue-600 transition-colors">
                   +91 7666133386
                 </a>
               </div>
@@ -70,8 +70,8 @@ export function Contact() {
                 <MapPin size={24} />
               </div>
               <div>
-                <h4 className="font-bold text-lg mb-1">Location</h4>
-                <p className="text-zinc-600 dark:text-zinc-400">
+                <h4 className="font-bold text-lg mb-1 text-zinc-900 dark:text-white">Location</h4>
+                <p className="text-zinc-600 dark:text-zinc-300">
                   Kolhapur, Maharashtra, India
                 </p>
               </div>
@@ -93,45 +93,45 @@ export function Contact() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="lg:col-span-2 bg-white dark:bg-zinc-800 p-8 md:p-10 rounded-2xl shadow-sm border border-zinc-100 dark:border-zinc-700"
+            className="lg:col-span-2 bg-white dark:bg-zinc-900 p-8 md:p-10 rounded-2xl shadow-sm border border-zinc-100 dark:border-zinc-800"
           >
             <form className="space-y-6">
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="space-y-2">
-                  <label htmlFor="name" className="text-sm font-medium text-zinc-700 dark:text-zinc-300">Name</label>
+                  <label htmlFor="name" className="text-sm font-medium text-zinc-700 dark:text-zinc-200">Name</label>
                   <input
                     type="text"
                     id="name"
                     placeholder="Your Name"
-                    className="w-full px-4 py-3 bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
+                    className="w-full px-4 py-3 bg-zinc-50 dark:bg-[#0a0a0a] border border-zinc-200 dark:border-zinc-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all text-zinc-900 dark:text-white"
                   />
                 </div>
                 <div className="space-y-2">
-                  <label htmlFor="email" className="text-sm font-medium text-zinc-700 dark:text-zinc-300">Email</label>
+                  <label htmlFor="email" className="text-sm font-medium text-zinc-700 dark:text-zinc-200">Email</label>
                   <input
                     type="email"
                     id="email"
                     placeholder="Your Email"
-                    className="w-full px-4 py-3 bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
+                    className="w-full px-4 py-3 bg-zinc-50 dark:bg-[#0a0a0a] border border-zinc-200 dark:border-zinc-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all text-zinc-900 dark:text-white"
                   />
                 </div>
               </div>
               <div className="space-y-2">
-                <label htmlFor="subject" className="text-sm font-medium text-zinc-700 dark:text-zinc-300">Subject</label>
+                <label htmlFor="subject" className="text-sm font-medium text-zinc-700 dark:text-zinc-200">Subject</label>
                 <input
                   type="text"
                   id="subject"
                   placeholder="Subject"
-                  className="w-full px-4 py-3 bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
+                  className="w-full px-4 py-3 bg-zinc-50 dark:bg-[#0a0a0a] border border-zinc-200 dark:border-zinc-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all text-zinc-900 dark:text-white"
                 />
               </div>
               <div className="space-y-2">
-                <label htmlFor="message" className="text-sm font-medium text-zinc-700 dark:text-zinc-300">Message</label>
+                <label htmlFor="message" className="text-sm font-medium text-zinc-700 dark:text-zinc-200">Message</label>
                 <textarea
                   id="message"
                   rows={5}
                   placeholder="Your Message"
-                  className="w-full px-4 py-3 bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
+                  className="w-full px-4 py-3 bg-zinc-50 dark:bg-[#0a0a0a] border border-zinc-200 dark:border-zinc-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all text-zinc-900 dark:text-white"
                 ></textarea>
               </div>
               <button
